@@ -22,4 +22,5 @@ if [ ! $? -eq 0 ]; then
 fi
 
 git push origin master
-echo "Update contents"
+git push github master
+echo "Updated contents"
