@@ -4,7 +4,7 @@
 
 ## 微信公众号
 
-![alt text](assets/media/1768441571841.png)
+![alt text](assets/media/1768444506974.png)
 
 * [网页版](https://mendelow-app.chatopera.com)
 * [建议反馈](https://gitee.com/MendelowApp/feedback/issues/new)
